@@ -1,0 +1,3 @@
+Technically, a Memory Leak occurs when allocated virtual memory pages remain mapped to physical page frames in the page table, even after the logical reference in the user space has been lost. Since the OS kernel perceives these pages as active, resources are not reclaimed, leading to the depletion of available physical memory.
+
+Conversely, a Dangling Pointer refers to a pointer holding a virtual address that points to a memory region that has explicitly been deallocated. Dereferencing such a pointer can trigger a segmentation fault if the page mapping has been removed by the OS, or cause memory corruption (specifically, Use-After-Free) if the allocator has reused that address range for a new object

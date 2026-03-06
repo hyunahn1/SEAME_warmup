@@ -1,0 +1,27 @@
+# ninja log v6
+11	450	1769386633613420869	RacingGame_autogen/timestamp	4f6f63cee0e57cc1
+11	450	1769386633613420869	RacingGame_autogen/mocs_compilation.cpp	4f6f63cee0e57cc1
+1593	1699	1769386634768067934	RacingGame	13284508ca8c7e1b
+451	1257	1769386633625910846	CMakeFiles/RacingGame.dir/CarWorker.cpp.o	81afbf32740700ca
+451	1593	1769386633626035430	CMakeFiles/RacingGame.dir/RacingGame.cpp.o	380a99e0d7858c56
+450	1246	1769386633625671471	CMakeFiles/RacingGame.dir/Car.cpp.o	ebd33ef176b12c9a
+11	450	1769386633613420869	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module04/exercise00/build/Qt_6_8_3_for_macOS-Debug/RacingGame_autogen/mocs_compilation.cpp	4f6f63cee0e57cc1
+450	1434	1769386633625557429	CMakeFiles/RacingGame.dir/main.cpp.o	5f38497138104fd4
+11	450	1769386633613420869	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module04/exercise00/build/Qt_6_8_3_for_macOS-Debug/RacingGame_autogen/timestamp	4f6f63cee0e57cc1
+3	17	1769435565439745600	CMakeFiles/clean.additional	937f13a48360e2dd
+18	24	1769435565454059347	clean	33d3148c0401902f
+451	1217	1769386633625780012	CMakeFiles/RacingGame.dir/RaceTrack.cpp.o	1b800be3c61fb841
+450	1449	1769386633625342428	CMakeFiles/RacingGame.dir/RacingGame_autogen/mocs_compilation.cpp.o	35e3c725926eb52
+11	471	1769435576566519745	RacingGame_autogen/timestamp	4f6f63cee0e57cc1
+11	471	1769435576566519745	RacingGame_autogen/mocs_compilation.cpp	4f6f63cee0e57cc1
+11	471	1769435576566519745	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module04/exercise00/build/Qt_6_8_3_for_macOS-Debug/RacingGame_autogen/timestamp	4f6f63cee0e57cc1
+11	471	1769435576566519745	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module04/exercise00/build/Qt_6_8_3_for_macOS-Debug/RacingGame_autogen/mocs_compilation.cpp	4f6f63cee0e57cc1
+472	1336	1769435576579669409	CMakeFiles/RacingGame.dir/RaceTrack.cpp.o	1b800be3c61fb841
+472	1343	1769435576579552784	CMakeFiles/RacingGame.dir/Car.cpp.o	ebd33ef176b12c9a
+472	1344	1769435576579789742	CMakeFiles/RacingGame.dir/CarWorker.cpp.o	81afbf32740700ca
+472	1514	1769435576579423117	CMakeFiles/RacingGame.dir/main.cpp.o	5f38497138104fd4
+472	1530	1769435576579180159	CMakeFiles/RacingGame.dir/RacingGame_autogen/mocs_compilation.cpp.o	35e3c725926eb52
+472	1663	1769435576579915325	CMakeFiles/RacingGame.dir/RacingGame.cpp.o	380a99e0d7858c56
+1663	1863	1769435577770350184	RacingGame	13284508ca8c7e1b
+3	16	1769435833699080820	CMakeFiles/clean.additional	937f13a48360e2dd
+16	23	1769435833712797771	clean	33d3148c0401902f

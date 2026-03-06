@@ -1,0 +1,5 @@
+/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/CMakeFiles/phonebook.dir
+/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/CMakeFiles/phonebook_autogen_timestamp_deps.dir
+/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/CMakeFiles/phonebook_autogen.dir

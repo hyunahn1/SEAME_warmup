@@ -1,0 +1,23 @@
+# ninja log v6
+2	14	1769435833659389049	CMakeFiles/clean.additional	937f13a48360e2dd
+14	20	1769435833671486834	clean	33d3148c0401902f
+11	429	1769272699592280068	phonebook_autogen/timestamp	e1f277ea0240cbb5
+429	1636	1769272699606647070	CMakeFiles/phonebook.dir/main.cpp.o	64353ac8415c3b75
+11	429	1769272699592280068	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/phonebook_autogen/timestamp	e1f277ea0240cbb5
+11	429	1769272699592280068	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/phonebook_autogen/mocs_compilation.cpp	e1f277ea0240cbb5
+430	1460	1769272699607027486	CMakeFiles/phonebook.dir/ContactList.cpp.o	195567502693d6a1
+429	1605	1769272699606393111	CMakeFiles/phonebook.dir/phonebook_autogen/mocs_compilation.cpp.o	558e1300dcc29c42
+429	1766	1769272699606782820	CMakeFiles/phonebook.dir/MainWindow.cpp.o	a718d232b1b6eaa9
+11	429	1769272699592280068	phonebook_autogen/mocs_compilation.cpp	e1f277ea0240cbb5
+1767	1895	1769272700943896633	phonebook	84ac27a4397bbce8
+430	1407	1769272699606904153	CMakeFiles/phonebook.dir/Contact.cpp.o	9d7a403bd4e4d4ca
+10	459	1769435844732094464	phonebook_autogen/timestamp	e1f277ea0240cbb5
+10	459	1769435844732094464	phonebook_autogen/mocs_compilation.cpp	e1f277ea0240cbb5
+10	459	1769435844732094464	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/phonebook_autogen/timestamp	e1f277ea0240cbb5
+10	459	1769435844732094464	/Users/ahnhyunjun/Desktop/SEA_ME/SEA-ME-warm-up/Module03/exercise00/build/Qt_6_8_3_for_macOS-Debug/phonebook_autogen/mocs_compilation.cpp	e1f277ea0240cbb5
+460	1355	1769435844745362123	CMakeFiles/phonebook.dir/Contact.cpp.o	9d7a403bd4e4d4ca
+460	1389	1769435844745479081	CMakeFiles/phonebook.dir/ContactList.cpp.o	195567502693d6a1
+460	1549	1769435844744815790	CMakeFiles/phonebook.dir/phonebook_autogen/mocs_compilation.cpp.o	558e1300dcc29c42
+460	1563	1769435844745120873	CMakeFiles/phonebook.dir/main.cpp.o	64353ac8415c3b75
+460	1701	1769435844745247665	CMakeFiles/phonebook.dir/MainWindow.cpp.o	a718d232b1b6eaa9
+1702	1876	1769435845986910418	phonebook	84ac27a4397bbce8
